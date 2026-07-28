@@ -1,0 +1,12 @@
+int main ()
+{
+int i ;
+int j ;
+if ( true )
+{
+cout << " Hello " ;
+}
+i =  5 ;
+j = 10 ;
+return i+j ;
+}

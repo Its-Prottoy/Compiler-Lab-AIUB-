@@ -1,0 +1,56 @@
+Line 1: [ int main () ]
+
+	int - Keyword
+	main - Keyword
+	( - Punctuation
+	) - Punctuation
+
+Line 2: [ { ]
+
+	{ - Punctuation
+
+Line 3: [ int i ; ]
+
+	i - Identifier
+	; - Punctuation
+
+Line 4: [ int j ; ]
+
+	j - Identifier
+
+Line 5: [ if ( true ) ]
+
+	if - Keyword
+	true - Identifier
+
+Line 6: [ { ]
+
+
+Line 7: [ cout << " Hello " ; ]
+
+	cout - Keyword
+	<< - Operator
+	" - Punctuation
+	Hello - Constant
+
+Line 8: [ } ]
+
+	} - Punctuation
+
+Line 9: [ i =  5 ; ]
+
+	= - Operator
+	5 - Constant
+
+Line 10: [ j = 10 ; ]
+
+	10 - Constant
+
+Line 11: [ return i+j ; ]
+
+	return - Keyword
+	+ - Operator
+
+Line 12: [ } ]
+
+
